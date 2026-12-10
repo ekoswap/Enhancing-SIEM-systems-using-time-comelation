@@ -289,6 +289,12 @@ Possible future improvements include:
 
 ---
 
+## Graduation Project 2 — Session30
+
+Session30 evaluates persistent Schema C storage for the LANL engineering workloads. The integration experiments cover Compact SQLite ingestion, temporal retrieval, evidence compression, partition recovery, and durable intake.
+
+The [integration results](Session30_LANL_Persistent_Graph_v0_1/INTEGRATION_FIRST_RESULTS.md) describe the verified local results and remaining qualification gates. The experiment scripts refer to pinned local engineering inputs and checkpoints, which are kept outside this publication.
+
 ## Author
 
 Prepared by:

@@ -22,6 +22,16 @@ data/processed/
 *.7z
 *.rar
 
+# Local Session30 experiment payloads
+/Session30_LANL_Persistent_Graph_v0_1/**/_archive/
+/Session30_LANL_Persistent_Graph_v0_1/**/deps/
+/Session30_LANL_Persistent_Graph_v0_1/**/inspect_deps/
+/Session30_LANL_Persistent_Graph_v0_1/**/vendor-review/
+/Session30_LANL_Persistent_Graph_v0_1/**/*.sqlite*
+/Session30_LANL_Persistent_Graph_v0_1/**/*.duckdb*
+/Session30_LANL_Persistent_Graph_v0_1/**/*.jsonl
+/Session30_LANL_Persistent_Graph_v0_1/**/*.gzidx*
+
 # Keep outputs tracked, but ignore optional generated subfolders if empty/noisy
 outputs/logs/
 outputs/tables/
